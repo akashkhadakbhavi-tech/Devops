@@ -17,7 +17,7 @@ def test():
 def health():
     return {
         "status": "UP",
-        "message": "Flask application is healthy"
+        "message": "Flask application is a healthy"
     }
 
 
